@@ -1,0 +1,9 @@
+input/*
+!input/.keep
+work/*
+!work/.keep
+__pycache__/
+motion/node_modules/
+motion/public/cut.mp4
+motion/public/scenes/
+.remotion/
